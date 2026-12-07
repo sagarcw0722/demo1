@@ -3,3 +3,6 @@ b=20
 print("add=",a+b)
 
 print("sub=",a-b)
+
+print("multi=",a*b)
+
